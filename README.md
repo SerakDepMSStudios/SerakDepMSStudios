@@ -20,11 +20,11 @@
 
 En **SerakDepMS Studios** no solo escribimos código; construimos ecosistemas digitales completos. Nuestra operación integra soluciones tecnológicas, educación abierta y comunidad:
 
-- **Hub Central ([serakdepmsstudios.com](https://serakdepmsstudios.com)):** El portafolio principal de la empresa donde presentamos nuestros servicios tecnológicos, casos de éxito para clientes, proyectos de videojuegos y el Sandbox Web (HTML/CSS/JS).
-- **Portal Documental y Educativo ([serakdepmsstudios.org](https://serakdepmsstudios.org)):** Centro de conocimiento abierto con cursos gratuitos en PDF, bitácoras de ingeniería, especificaciones técnicas y guías para desarrolladores.
-- **Comunidad Gamer & eSports:** 12 divisiones competitivas dedicadas a torneos, eventos y gestión de comunidades de juegos.
-- **Comunidad Devs:** 8 divisiones técnicas enfocadas en programación, ciberseguridad, IA y desarrollo colaborativo.
-- **Comunidad Roblox:** Desarrollo de videojuegos inmersivos y creación de assets para la plataforma.
+- **Hub Central ([serakdepmsstudios.com](https://serakdepmsstudios.com)):** El escaparate comercial y operativo de la empresa donde presentamos nuestros servicios tecnológicos, casos de éxito para clientes, proyectos de videojuegos y el Sandbox Web (HTML/CSS/JS).
+- **Portal Documental y Educativo ([serakdepmsstudios.org](https://serakdepmsstudios.org)):** Centro de conocimiento abierto organizado en **Cursos**, **Guías** y **Proyectos** con 5 manuales técnicos completos descargables en PDF (licencia `CC BY-NC-SA 4.0`).
+- **Comunidad Gamer & eSports:** Divisiones competitivas dedicadas a torneos, eventos y gestión de comunidades de videojuegos.
+- **Comunidad Devs & Open Source:** Ecosistema técnico enfocado en programación, ciberseguridad, IA y desarrollo colaborativo conectado al flujo **Web → WhatsApp → GitHub**.
+- **Comunidad Roblox:** Desarrollo de experiencias interactivas en Luau y creación de assets para la plataforma.
 
 **Ecosistema Principal:** [serakdepmsstudios.com](https://serakdepmsstudios.com) · **Portal Educativo y PDFs:** [serakdepmsstudios.org](https://serakdepmsstudios.org)
 
@@ -32,10 +32,10 @@ En **SerakDepMS Studios** no solo escribimos código; construimos ecosistemas di
 
 ## Proyectos y Casos de Éxito
 
-- **Arena Tours Cartagena (Desarrollo Web a Medida):** [Plataforma web corporativa y sistema de reservas](https://arenatourscartagena.com/) desarrollado por SerakDepMS Studios como solución digital integral para una empresa del sector turístico, exhibido en nuestro portafolio principal ([serakdepmsstudios.com](https://serakdepmsstudios.com)).
-- **Portal de Documentación y Cursos (`.org`):** [Repositorio abierto](https://serakdepmsstudios.org) de guías técnicas, bitácoras de desarrollo y material formativo descargable en PDF.
-- **Sandbox Web HTML/CSS/JS (`.com`):** [Entorno interactivo en vivo](https://serakdepmsstudios.com/gamer/pages/laboratorio.html) para prototipado y práctica frontend directo en el navegador.
-- **Open Source DevKit:** [Repositorio colaborativo](https://github.com/SerakDepMSStudios) con herramientas, arquitectura y recursos abiertos para desarrolladores.
+- **SerakDepMS DevKit (Open Source — Licencia MIT):** [Repositorio oficial](https://github.com/SerakDepMSStudios/Serak-DevKit) estructurado en **7 divisiones técnicas** (`ai-machine-learning`, `backend-apis`, `cybersecurity-devsecops`, `game-development`, `mobile-development`, `python-data-science` y `web-development`), respaldado por su [Documentación Oficial en PDF](https://serakdepmsstudios.org/docs/proyectos/documentacion-oficial-serak-devkit.pdf).
+- **Sandbox Web HTML/CSS/JS (`.com`):** [Entorno interactivo en vivo](https://serakdepmsstudios.com/gamer/pages/laboratorio.html) para prototipado y práctica frontend directo en el navegador sin backend, acompañado de su [Guía Oficial del Editor (PDF)](https://serakdepmsstudios.org/docs/guias/guia-editor-codigo-sandbox.pdf).
+- **Catálogo de Cursos Técnicos (`.org`):** [Manuales completos en PDF](https://serakdepmsstudios.org) de Lógica de Programación y Algoritmos, Desarrollo Web Frontend y Diseño de Videojuegos en Roblox (Luau).
+- **Arena Tours Cartagena (Desarrollo Web a Medida):** [Plataforma web corporativa y sistema de reservas](https://arenatourscartagena.com/) desarrollado por SerakDepMS Studios como solución digital integral para el sector turístico, exhibido en nuestro portafolio principal ([serakdepmsstudios.com](https://serakdepmsstudios.com)).
 
 ---
 
@@ -74,7 +74,7 @@ Nuestro enfoque técnico se centra en el desarrollo web moderno, la creación de
 
 ## Únete a nuestras Comunidades
 
-Conéctate a través de nuestros canales oficiales para recibir actualizaciones, compartir proyectos y participar en eventos.
+Conéctate a través de nuestros canales oficiales activos para recibir actualizaciones, compartir proyectos, resolver dudas y participar en el ecosistema:
 
 <p align="center">
   <a href="https://www.whatsapp.com/channel/0029Vb8eLdmKAwEimFehzt3j">
@@ -88,12 +88,15 @@ Conéctate a través de nuestros canales oficiales para recibir actualizaciones,
   </a>
 </p>
 
+> **Aviso de estado comunitario:** Nuestros dos servidores oficiales de Discord (**Devs** y **Gamer**) se encuentran temporalmente en pausa por mantenimiento hasta comienzos de **2027**. Actualmente operamos de forma directa y activa a través de **WhatsApp** y **GitHub Discussions**.
+
 ---
 
 ## Enlaces Oficiales
 
 - **Sitio Web Principal:** [serakdepmsstudios.com](https://serakdepmsstudios.com)
 - **Portal Educativo y Documentación:** [serakdepmsstudios.org](https://serakdepmsstudios.org)
+- **Repositorio DevKit:** [github.com/SerakDepMSStudios/Serak-DevKit](https://github.com/SerakDepMSStudios/Serak-DevKit)
 - **X / Twitter:** [@serakdepms](https://x.com/serakdepms)
 - **Instagram:** [@serakdepmsstudios](https://www.instagram.com/serakdepmsstudios)
 - **Facebook:** [serakdepmsstudios.oficial](https://www.facebook.com/serakdepmsstudios.oficial)
