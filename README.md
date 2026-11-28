@@ -12,7 +12,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF66¢er=true&vCenter=true&width=600&height=60&lines=Construimos+Ecosistemas+Digitales;Desarrollo+Web+Full+Stack;Videojuegos+%26+eSports;Educaci%C3%B3n+Abierta+%26+Documentaci%C3%B3n;Comunidades+Tech+(Gamer+%2B+Devs)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=%2300FF66¢er=true&vCenter=true&width=450&height=50&lines=Construimos+Ecosistemas+Digitales;Desarrollo+Web+Full+Stack;Videojuegos+%26+eSports;Educaci%C3%B3n+Abierta+%26+Documentaci%C3%B3n;Comunidades+Tech+(Gamer+%2B+Devs)" alt="Typing SVG" />
   </a>
 </div>
 
