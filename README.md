@@ -99,7 +99,7 @@ Conéctate a través de nuestros canales oficiales activos para recibir actualiz
 - **Sitio Web Principal:** [serakdepmsstudios.com](https://serakdepmsstudios.com)
 - **Portal Educativo y Documentación:** [serakdepmsstudios.org](https://serakdepmsstudios.org)
 - **Repositorio DevKit:** [github.com/SerakDepMSStudios/Serak-DevKit](https://github.com/SerakDepMSStudios/Serak-DevKit)
-- **X / Twitter:** [@serakdepms](https://x.com/serakdepmss)
+- **X / Twitter:** [@serakdepmss](https://x.com/serakdepmss)
 - **Instagram:** [@serakdepmsstudios](https://www.instagram.com/serakdepmsstudios)
 - **Facebook:** [serakdepmsstudios.oficial](https://www.facebook.com/serakdepmsstudios.oficial)
 - **LinkedIn:** [SerakDepMS](https://www.linkedin.com/in/SerakDepMS)
