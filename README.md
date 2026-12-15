@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/profile.gif" alt="SerakDepMS Studios Ecosystem" width="120">
+  <img src="images/profile.jpg" alt="SerakDepMS Studios Ecosystem" width="120">
 </p>
 
 <h1 align="center">SerakDepMS Studios (SDMSS)</h1>
