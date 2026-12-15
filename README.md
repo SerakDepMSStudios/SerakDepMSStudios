@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="images/profile.gif" alt="SerakDepMS Studios Ecosystem" width="120" style="border-radius: 50%;">
+  <img src="images/profile.gif" alt="SerakDepMS Studios Ecosystem" width="120">
 </p>
 
 <h1 align="center">SerakDepMS Studios (SDMSS)</h1>
 <h3 align="center">Serak Digital Mastery Studios Solutions</h3>
 
 <p align="center">
-  <strong>Empresa tecnológica y ecosistema digital. Construimos producto digital, conocimiento abierto y las comunidades que lo usan.<br>
-  Web, Videojuegos, Ciberseguridad, Educación Abierta y Comunidades Tech.</strong>
+  <strong>Somos una empresa tecnológica y ecosistema digital en Cartagena, Colombia. Construimos producto digital, conocimiento abierto y las comunidades que lo usan.<br>
+  Desarrollo Web Full-Stack, Videojuegos, Ciberseguridad, Educación Abierta y Comunidades Tech.</strong>
 </p>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=%2300FF66¢er=true&vCenter=true&width=450&height=50&lines=Construimos+Ecosistemas+Digitales;Desarrollo+Web+Full+Stack;Videojuegos+%26+eSports;Educaci%C3%B3n+Abierta+%26+Documentaci%C3%B3n;Comunidades+Tech+(Gamer+%2B+Devs)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=%2300FF66¢er=true&vCenter=true&width=450&height=50&lines=Construimos+Ecosistemas+Digitales;Desarrollo+Web+Full-Stack;Videojuegos+%26+eSports;Educaci%C3%B3n+Abierta+%26+Documentaci%C3%B3n;Comunidades+Tech+(Gamer+%2B+Devs)" alt="Typing SVG" />
   </a>
 </div>
 
@@ -22,7 +22,7 @@
 
 En **SerakDepMS Studios** no solo escribimos código; construimos ecosistemas digitales completos. Nuestra operación integra soluciones tecnológicas, educación abierta y comunidad:
 
-- **Hub Central ([serakdepmsstudios.com](https://serakdepmsstudios.com)):** El escaparate comercial y operativo de la empresa donde presentamos nuestros servicios tecnológicos, casos de éxito para clientes, proyectos de videojuegos y el Sandbox Web (HTML/CSS/JS).
+- **Hub Central ([serakdepmsstudios.com](https://serakdepmsstudios.com)):** Escaparate comercial y operativo donde presentamos nuestros servicios tecnológicos, casos de éxito para clientes, proyectos de videojuegos y el Sandbox Web (HTML/CSS/JS).
 - **Portal Documental y Educativo ([serakdepmsstudios.org](https://serakdepmsstudios.org)):** Centro de conocimiento abierto organizado en **Cursos**, **Guías** y **Proyectos** con 5 manuales técnicos completos descargables en PDF (licencia `CC BY-NC-SA 4.0`).
 - **Comunidad Gamer & eSports:** Divisiones competitivas dedicadas a torneos, eventos y gestión de comunidades de videojuegos.
 - **Comunidad Devs & Open Source:** Ecosistema técnico enfocado en programación, ciberseguridad, IA y desarrollo colaborativo conectado al flujo **Web → WhatsApp → GitHub**.
@@ -99,7 +99,7 @@ Conéctate a través de nuestros canales oficiales activos para recibir actualiz
 - **Sitio Web Principal:** [serakdepmsstudios.com](https://serakdepmsstudios.com)
 - **Portal Educativo y Documentación:** [serakdepmsstudios.org](https://serakdepmsstudios.org)
 - **Repositorio DevKit:** [github.com/SerakDepMSStudios/Serak-DevKit](https://github.com/SerakDepMSStudios/Serak-DevKit)
-- **X / Twitter:** [@serakdepms](https://x.com/serakdepms)
+- **X / Twitter:** [@serakdepms](https://x.com/serakdepmss)
 - **Instagram:** [@serakdepmsstudios](https://www.instagram.com/serakdepmsstudios)
 - **Facebook:** [serakdepmsstudios.oficial](https://www.facebook.com/serakdepmsstudios.oficial)
 - **LinkedIn:** [SerakDepMS](https://www.linkedin.com/in/SerakDepMS)
