@@ -10,11 +10,11 @@
   Desarrollo Web y Plataformas, Videojuegos, Ciberseguridad y Diseño Gráfico y UI/UX.</strong>
 </p>
 
-<div align="center">
+<p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=%2300FF66¢er=true&vCenter=true&width=450&height=50&lines=SerakDepMS+Studios+S.A.S.;Desarrollo+Web+%26+Plataformas;Desarrollo+de+Videojuegos;Ciberseguridad;Dise%C3%B1o+Gr%C3%A1fico+%26+UI%2FUX" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=%2300FF66¢er=true&vCenter=true&width=720&height=50&lines=SerakDepMS+Studios+S.A.S.;Desarrollo+Web+%26+Plataformas;Desarrollo+de+Videojuegos;Ciberseguridad;Dise%C3%B1o+Gr%C3%A1fico+%26+UI%2FUX" alt="Typing SVG" />
   </a>
-</div>
+</p>
 
 ---
 
