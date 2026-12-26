@@ -6,13 +6,13 @@
 <h3 align="center">Serak Digital Mastery Studios Solutions</h3>
 
 <p align="center">
-  <strong>Empresa tecnológica y de entretenimiento interactivo en Cartagena, Colombia.<br>
-  Desarrollo Web y Plataformas, Videojuegos, Ciberseguridad y Diseño UI/UX.</strong>
+  <strong>Empresa de desarrollo de software y tecnología en Cartagena de Indias, Bolívar, Colombia.<br>
+  Desarrollo Web y Plataformas, Videojuegos, Ciberseguridad y Diseño Gráfico y UI/UX.</strong>
 </p>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=%2300FF66¢er=true&vCenter=true&width=450&height=50&lines=SerakDepMS+Studios+S.A.S.;Desarrollo+Web+%26+Plataformas;Videojuegos+%26+eSports;Ciberseguridad;Dise%C3%B1o+Gr%C3%A1fico+%26+UI%2FUX" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=%2300FF66¢er=true&vCenter=true&width=450&height=50&lines=SerakDepMS+Studios+S.A.S.;Desarrollo+Web+%26+Plataformas;Desarrollo+de+Videojuegos;Ciberseguridad;Dise%C3%B1o+Gr%C3%A1fico+%26+UI%2FUX" alt="Typing SVG" />
   </a>
 </div>
 
@@ -20,19 +20,19 @@
 
 ## Quiénes Somos
 
-**SerakDepMS Studios S.A.S.** (Serak Digital Mastery Studios Solutions) es un estudio independiente con sede en Cartagena, Colombia, enfocado en soluciones digitales a medida, experiencias interactivas y conocimiento abierto.
+Somos **SerakDepMS Studios S.A.S.** (Serak Digital Mastery Studios Solutions), una empresa de desarrollo de software y tecnología con sede en Cartagena de Indias, Bolívar, Colombia. Diseñamos, construimos e implementamos soluciones digitales a medida con rigor técnico y enfoque en calidad real.
 
-- **Ecosistema Comercial y Operativo ([serakdepmsstudios.com](https://serakdepmsstudios.com)):** Presentación institucional, servicios tecnológicos y canales de contacto.
-- **Portal Documental y Formativo ([serakdepmsstudios.org](https://serakdepmsstudios.org)):** Recursos abiertos, guías y material de referencia del estudio.
+- **Ecosistema Comercial y Operativo ([serakdepmsstudios.com](https://serakdepmsstudios.com)):** Nuestra presentación institucional, servicios tecnológicos y canales oficiales de contacto.
+- **Portal Documental y Formativo ([serakdepmsstudios.org](https://serakdepmsstudios.org)):** Documentación, guías técnicas y recursos formativos que publicamos desde nuestra empresa.
 
 ---
 
-## Pilares de Operación
+## Líneas Oficiales
 
-- **Desarrollo Web y Plataformas:** Sitios, tiendas online, paneles y automatización.
-- **Desarrollo de Videojuegos:** Producción multi-motor, sistemas interactivos, optimización y QA.
-- **Ciberseguridad:** Auditorías, análisis de vulnerabilidades y endurecimiento.
-- **Diseño Gráfico y Publicitario:** Identidad visual, UI/UX y piezas comerciales.
+- **Desarrollo Web y Plataformas:** Diseñamos sitios web, tiendas en línea, paneles administrativos y automatización a medida.
+- **Desarrollo de Videojuegos:** Producción multi-motor, sistemas interactivos, optimización y pruebas de calidad (QA).
+- **Ciberseguridad:** Auditorías técnicas, análisis de vulnerabilidades y endurecimiento de infraestructura.
+- **Diseño Gráfico y UI/UX:** Identidad visual, interfaces centradas en el usuario y piezas comerciales.
 
 ---
 
